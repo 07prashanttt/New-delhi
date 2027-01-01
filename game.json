@@ -1,0 +1,21 @@
+{
+  "title": "Virtual Connaught Place",
+  "place": "Connaught Place, New Delhi",
+  "line": "Real roads, real buildings, real names. Walk around, take any vehicle and explore.",
+  "start": "Rajiv Chowk Central Park",
+  "time": "evening",
+  "rain": false,
+  "traffic": 1,
+  "crowds": true,
+  "foodStreet": true,
+  "plate": "MY CITY",
+  "bus": "CITY BUS",
+  "busRoute": "1  CITY CENTRE",
+  "buildings": [],
+  "map": {
+    "lat": 28.63177,
+    "lon": 77.21938,
+    "size": 1200,
+    "country": "in"
+  }
+}
